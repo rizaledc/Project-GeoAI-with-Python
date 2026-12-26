@@ -18,6 +18,7 @@ Setiap bulan, sistem mengunduh citra MODIS dan curah hujan CHIRPS, memprediksi p
 | `data/` | Tabel bulanan per wilayah dan hasil peringatan |
 | `model/` | Model dan `card.json` |
 | `.github/workflows/update.yml` | Jadwal pembaruan setiap tanggal 5 |
+| `notebooks/` | Notebook praktikum BAB 2 sampai BAB 16 |
 
 ## Menjalankan di komputer sendiri
 
@@ -36,6 +37,12 @@ python update.py            # bulan yang baru berakhir
 python monitor.py           # pemeriksaan data dan peringatan
 python train.py 2026        # melatih ulang dengan data sampai 2026
 ```
+
+## Notebook praktikum
+
+Folder `notebooks/` memuat praktikum BAB 2 sampai BAB 16, satu berkas untuk setiap bab. Unduh berkasnya, lalu buka di Google Colab, Kaggle, atau JupyterLab. Data satelit diunduh otomatis saat notebook dijalankan.
+
+Kode BAB 3 di dalam buku juga memakai `bab3_sample_data.py`. Letakkan berkas itu satu folder dengan notebook yang dijalankan.
 
 ## Memasang secara daring
 
