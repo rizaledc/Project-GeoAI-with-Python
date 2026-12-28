@@ -1,6 +1,6 @@
 # Project GeoAI with Python
 
-Sistem peringatan dini kekeringan pertanian untuk Blora, Tuban, dan Bojonegoro. Proyek ini adalah bahan BAB 16 buku **GeoAI dengan Python: Panduan Praktis AI Geospasial untuk Pertanian Presisi** karya Sudianto dan Rizal Wahyu Pratama.
+Sistem peringatan dini kekeringan pertanian untuk Blora, Tuban, dan Bojonegoro. Proyek ini adalah bahan BAB 16 buku **GeoAI dengan Python: Konsep, Metode, dan Penerapan AI Geospasial untuk Pertanian Presisi** karya Sudianto dan Rizal Wahyu Pratama.
 
 *An agricultural drought early-warning system, chapter 16 of the Indonesian book "GeoAI dengan Python" by Sudianto and Rizal Wahyu Pratama.*
 
@@ -18,7 +18,7 @@ Setiap bulan, sistem mengunduh citra MODIS dan curah hujan CHIRPS, memprediksi p
 | `data/` | Tabel bulanan per wilayah dan hasil peringatan |
 | `model/` | Model dan `card.json` |
 | `.github/workflows/update.yml` | Jadwal pembaruan setiap tanggal 5 |
-| `notebooks/` | Notebook praktikum BAB 2 sampai BAB 16 |
+| `notebooks/` | Kode sumber BAB 2 sampai BAB 16 |
 
 ## Menjalankan di komputer sendiri
 
@@ -38,9 +38,9 @@ python monitor.py           # pemeriksaan data dan peringatan
 python train.py 2026        # melatih ulang dengan data sampai 2026
 ```
 
-## Notebook praktikum
+## Kode sumber buku
 
-Folder `notebooks/` memuat praktikum BAB 2 sampai BAB 16, satu berkas untuk setiap bab. Unduh berkasnya, lalu buka di Google Colab, Kaggle, atau JupyterLab. Data satelit diunduh otomatis saat notebook dijalankan.
+Folder `notebooks/` memuat kode sumber BAB 2 sampai BAB 16 dalam format notebook, satu berkas untuk setiap bab, dari `kode_bab02.ipynb` sampai `kode_bab16.ipynb`. Unduh berkasnya, lalu buka di Google Colab, Kaggle, atau JupyterLab. Data satelit diunduh otomatis saat notebook dijalankan.
 
 Kode BAB 3 di dalam buku juga memakai `bab3_sample_data.py`. Letakkan berkas itu satu folder dengan notebook yang dijalankan.
 
